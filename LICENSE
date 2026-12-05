@@ -1,0 +1,23 @@
+NAFSAN SPIDER V1 - licence
+Copyright (c) 2026 NAFSAN ROBOTICS
+
+Everything in this project - the 3D designs (STL/), the pictures and video (Images/), the build
+guide PDF, README.md and all the code (CAD/ Python, Arduino/ sketch and PhoneApp/ app) - is
+licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+licence (CC BY-NC-SA 4.0).
+
+Summary (the full legal text below is what counts):
+
+  You MAY   print, build, use, change and share the robot, its files and its code for personal,
+            school, club and other non-commercial use.
+  You MUST  credit "NAFSAN ROBOTICS - NAFSAN SPIDER V1" with a link to this project, say if you
+            changed anything, and share your changes under this same licence.
+  You MAY NOT use any of it commercially. That includes selling printed parts, kits, assembled
+            robots or the files, and using the code or designs in a paid product or service.
+            For commercial use, ask NAFSAN ROBOTICS for written permission.
+
+There is no warranty: the project is provided "as is", and you build and use it at your own risk
+(lithium cells, chargers and moving parts need care).
+
+Full licence text: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+Human-readable summary: https://creativecommons.org/licenses/by-nc-sa/4.0/

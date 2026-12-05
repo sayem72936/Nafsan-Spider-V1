@@ -1,0 +1,61 @@
+1. Printed parts
+  OK   body plate  is one solid piece  42.2 cm3, 1 piece(s)
+  OK   body shell  is one solid piece  48.2 cm3, 1 piece(s)
+  OK   hip         is one solid piece  5.6 cm3, 1 piece(s)
+  OK   leg         is one solid piece  7.2 cm3, 1 piece(s)
+2. Fits
+  OK   hip servo FL drops into the plate  overlap -0.00 mm3
+  OK   hip servo FL ear screws hit the pilot holes  0.00 mm off
+  OK   hip servo FL flange rests on the plate (case clearance)  gap 0.28 mm
+  OK   hip servo FR drops into the plate  overlap -0.00 mm3
+  OK   hip servo FR ear screws hit the pilot holes  0.00 mm off
+  OK   hip servo FR flange rests on the plate (case clearance)  gap 0.28 mm
+  OK   hip servo RL drops into the plate  overlap -0.00 mm3
+  OK   hip servo RL ear screws hit the pilot holes  0.00 mm off
+  OK   hip servo RL flange rests on the plate (case clearance)  gap 0.28 mm
+  OK   hip servo RR drops into the plate  overlap -0.00 mm3
+  OK   hip servo RR ear screws hit the pilot holes  0.00 mm off
+  OK   hip servo RR flange rests on the plate (case clearance)  gap 0.28 mm
+  OK   knee servo sits in the hip part  overlap -0.00 mm3
+  OK   knee servo ear screw at r = 8.6 has a pilot hole in solid plastic
+  OK   knee servo ear screw at r = 36.4 has a pilot hole in solid plastic
+  OK   knee servo can be lowered into the hip part from above  max overlap 0.00 mm3
+  OK   hip horn fits its pocket  overlap 0.00 mm3
+  OK   hip horn is locked in its pocket (turning 7 deg hits)  21.9 mm3
+  OK   hip horn is locked in its pocket (turning 14 deg hits)  47.0 mm3
+  OK   knee horn fits the leg pocket  overlap 0.00 mm3
+  OK   knee horn is locked in the leg (turning 7 deg hits)  21.9 mm3
+  OK   hip horn screw reachable from above
+  OK   knee horn screw reachable from outside
+  OK   shell sits on the plate
+  OK   shell screw (+20, +34) plate hole / post hole line up  0.00 / 0.00 mm off
+  OK   shell screw (+20, -34) plate hole / post hole line up  0.00 / 0.00 mm off
+  OK   shell screw (-20, +34) plate hole / post hole line up  0.00 / 0.00 mm off
+  OK   shell screw (-20, -34) plate hole / post hole line up  0.00 / 0.00 mm off
+  OK   HC-SR04 slides into the head grooves  max overlap 0.00 mm3
+  OK   HC-SR04 is held (moving 0.6-0.8 mm any way hits the shell or the stop)  min 12.60 mm3
+  OK   eyes stick out of the head  4.0 mm
+3. Assembled robot
+  OK   assembled robot (60 x 56 mm board): no clashes between body, shell, servos, battery, boards, screws
+  OK   power switch clears the servo plugs (60 x 56 mm board)  12.2 mm
+  OK   assembled robot (69 x 54 mm board): no clashes between body, shell, servos, battery, boards, screws
+  OK   power switch clears the servo plugs (69 x 54 mm board)  11.3 mm
+  OK   assembled robot (53 x 36 mm board): no clashes between body, shell, servos, battery, boards, screws
+  OK   power switch clears the servo plugs (53 x 36 mm board)  5.6 mm
+4. Leg motion (whole firmware range)
+  OK   leg FL full range clear of body / shell / electronics  worst 0.00 mm3 
+  OK   leg FR full range clear of body / shell / electronics  worst 0.00 mm3 
+  OK   leg RL full range clear of body / shell / electronics  worst 0.00 mm3 
+  OK   leg RR full range clear of body / shell / electronics  worst 0.00 mm3 
+  OK   legs FL and FR never touch  worst 0.00 mm3
+  OK   legs FL and RL never touch  worst 0.00 mm3
+  OK   legs FR and RR never touch  worst 0.00 mm3
+  OK   legs RL and RR never touch  worst 0.00 mm3
+5. Standing
+  OK   all 4 feet on the ground at the neutral pose  foot z = -40.00
+  OK   battery and body clear the ground when standing  19.0 mm
+  OK   foot lifts high enough to step (knee at its lift limit)  41.9 mm
+  OK   knee at its push limit raises the body  feet go -10.4 mm lower -> body up
+
+53/53 checks passed
+ALL CHECKS PASSED
