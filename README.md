@@ -347,3 +347,5 @@ The electronics in the test use typical sizes. The assembly test is run with 3 e
 licensed **CC BY-NC-SA 4.0: non-commercial use only**. You may build, change and share it for personal,
 school and club use if you credit NAFSAN ROBOTICS and share your changes the same way. Selling parts, kits,
 robots or files, or using the code or designs commercially, needs written permission. See [LICENSE](LICENSE).
+
+Arduino is a trademark of Arduino SA. NAFSAN ROBOTICS is not connected with or endorsed by Arduino.
